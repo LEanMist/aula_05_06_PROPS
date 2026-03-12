@@ -1,0 +1,18 @@
+.card {
+  background-color: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 10px;
+  width: 250px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.danger {
+  color: var(--perigo);
+  font-weight: bold;
+}
+
+.safe {
+  color: var(--segurança);
+  font-weight: bold;
+}
